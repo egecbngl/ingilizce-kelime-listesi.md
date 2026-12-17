@@ -1,2 +1,8 @@
-# gunluk-kelimeler.md
-B2 seviyesinde öğrendiğim günlük ve teknik İngilizce kelimelerin, anlamlarının ve örnek cümlelerinin tutulduğu kişisel kelime listesi.
+# İngilizce Kelime Listesi (B2)
+
+İngilizce çalışma sürecimde öğrendiğim yeni günlük ve teknik kelimeleri, Türkçe karşılıklarını ve örnek cümlelerini kategorilere ayrılmış olarak biriktirdiğim kişisel arşiv.
+
+## Kategoriler
+
+- [Teknik ve Akademik Kelimeler](teknik-kelimeler.md)
+- [Günlük Kelimeler](gunluk-kelimeler.md)
