@@ -1,4 +1,12 @@
 # Günlük Kelimeler
+
+| Kelime | Tür | Türkçe Anlamı | Örnek Cümle |
+| :--- | :--- | :--- | :--- |
+| **Consistent** | Sıfat | Tutarlı, istikrarlı | Consistent practice is the key to learning a language. |
+| **Eventually** | Zarf | Sonunda, nihayetinde | Eventually, everything will make sense. |
+| **Relevant** | Sıfat | İlgili, alakalı | Please share only the relevant details. |
+| **Reliable** | Sıfat | Güvenilir | He is a reliable teammate who always finishes his tasks on time. |
+| **Adjust** | Fiil | Ayarlamak, uyum sağlamak | It took a few days to adjust to the new schedule. |
 | **Convenient** | Sıfat | Kullanışlı, uygun, elverişli | Taking the bus is more convenient than driving in traffic. |
 | **Hesitate** | Fiil | Tereddüt etmek, çekinmek | Don't hesitate to ask if you need any help. |
 | **Affordable** | Sıfat | Uygun fiyatlı, ekonomik | We found an affordable cafe near the campus. |
