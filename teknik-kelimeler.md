@@ -1,3 +1,11 @@
+# Teknik ve Akademik Kelimeler
+
+| Kelime | Tür | Türkçe Anlamı | Örnek Cümle |
+| :--- | :--- | :--- | :--- |
+| **Implement** | Fiil | Uygulamak, hayata geçirmek | We need to implement this feature before the deadline. |
+| **Debugging** | İsim | Hata ayıklama | Debugging took longer than writing the actual code. |
+| **Maintain** | Fiil | Sürdürmek, bakımını yapmak | It is important to maintain a clean code structure. |
+| **Approach** | İsim | Yaklaşım | We tried a different approach to solve the problem. |
 | **Efficient** | Sıfat | Verimli | This algorithm is much more efficient than the previous one. |
 | **Execute** | Fiil | Çalıştırmak, yürütmek | The computer will execute the instructions step by step. |
 | **Constraint** | İsim | Kısıtlama, sınır | Time was the biggest constraint during the project. |
