@@ -12,3 +12,5 @@
 | **Affordable** | Sıfat | Uygun fiyatlı, ekonomik | We found an affordable cafe near the campus. |
 | **Postpone** | Fiil | Ertelemek | We had to postpone the meeting until Monday. |
 | **Appreciate** | Fiil | Takdir etmek, kıymetini bilmek | I really appreciate your support during this week. |
+| **Persuade** | Fiil | İkna etmek | She managed to persuade her friends to join the trip. |
+| **Gradually** | Zarf | Yavaş yavaş, kademeli olarak | My reading speed is gradually improving with daily practice. |
