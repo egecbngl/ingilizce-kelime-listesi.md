@@ -14,3 +14,5 @@
 | **Appreciate** | Fiil | Takdir etmek, kıymetini bilmek | I really appreciate your support during this week. |
 | **Persuade** | Fiil | İkna etmek | She managed to persuade her friends to join the trip. |
 | **Gradually** | Zarf | Yavaş yavaş, kademeli olarak | My reading speed is gradually improving with daily practice. |
+| **Flexible** | Sıfat | Esnek | My schedule is flexible enough to meet after class. |
+| **Outcome** | İsim | Sonuç, netice | Everyone was pleased with the final outcome of the event. |
