@@ -12,3 +12,6 @@
 | **Determine** | Fiil | Belirlemek, saptamak | The test results will determine which method works best. |
 | **Analyze** | Fiil | Analiz etmek, incelemek | We need to analyze the data before drawing a conclusion. |
 | **Structure** | İsim | Yapı, düzen | A good folder structure makes the repository easier to navigate. |
+| **Modify** | Fiil | Değiştirmek, düzenlemek | You can modify the layout without affecting the underlying data. |
+| **Requirement** | İsim | Gereksinim, şart | Meeting every system requirement is essential before release. |
+| **Validate** | Fiil | Doğrulamak, geçerliliğini onaylamak | Always validate user input to prevent unexpected errors. |
