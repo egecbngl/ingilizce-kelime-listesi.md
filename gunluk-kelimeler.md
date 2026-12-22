@@ -18,3 +18,5 @@
 | **Outcome** | İsim | Sonuç, netice | Everyone was pleased with the final outcome of the event. |
 | **Negotiate** | Fiil | Müzakere etmek, pazarlık yapmak | They met to negotiate the terms of the agreement. |
 | **Noticeable** | Sıfat | Fark edilir, göze çarpan | There is a noticeable improvement in your English speaking skills. |
+| **Reluctant** | Sıfat | İsteksiz, çekingen | He was reluctant to share his opinion during the discussion. |
+| **Assume** | Fiil | Varsaymak, farz etmek | I didn't hear from you, so I assumed everything went well. |
