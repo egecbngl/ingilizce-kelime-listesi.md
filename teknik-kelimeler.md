@@ -18,3 +18,6 @@
 | **Optimize** | Fiil | Optimize etmek, en verimli hale getirmek | We should optimize the query to reduce loading time. |
 | **Parameter** | İsim | Parametre, değişken | Each function accepts a different parameter to customize its behavior. |
 | **Evaluate** | Fiil | Değerlendirmek | We need to evaluate the performance of the new update. |
+| **Compatible** | Sıfat | Uyumlu | Make sure the new library is compatible with your current version. |
+| **Generate** | Fiil | Oluşturmak, üretmek | The script will automatically generate a summary report. |
+| **Deploy** | Fiil | Yayına almak, dağıtmak | We plan to deploy the updated website later this evening. |
