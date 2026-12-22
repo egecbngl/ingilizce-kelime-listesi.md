@@ -15,3 +15,6 @@
 | **Modify** | Fiil | Değiştirmek, düzenlemek | You can modify the layout without affecting the underlying data. |
 | **Requirement** | İsim | Gereksinim, şart | Meeting every system requirement is essential before release. |
 | **Validate** | Fiil | Doğrulamak, geçerliliğini onaylamak | Always validate user input to prevent unexpected errors. |
+| **Optimize** | Fiil | Optimize etmek, en verimli hale getirmek | We should optimize the query to reduce loading time. |
+| **Parameter** | İsim | Parametre, değişken | Each function accepts a different parameter to customize its behavior. |
+| **Evaluate** | Fiil | Değerlendirmek | We need to evaluate the performance of the new update. |
