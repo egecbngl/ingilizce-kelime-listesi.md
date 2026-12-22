@@ -16,3 +16,5 @@
 | **Gradually** | Zarf | Yavaş yavaş, kademeli olarak | My reading speed is gradually improving with daily practice. |
 | **Flexible** | Sıfat | Esnek | My schedule is flexible enough to meet after class. |
 | **Outcome** | İsim | Sonuç, netice | Everyone was pleased with the final outcome of the event. |
+| **Negotiate** | Fiil | Müzakere etmek, pazarlık yapmak | They met to negotiate the terms of the agreement. |
+| **Noticeable** | Sıfat | Fark edilir, göze çarpan | There is a noticeable improvement in your English speaking skills. |
