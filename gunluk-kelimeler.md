@@ -20,3 +20,5 @@
 | **Noticeable** | Sıfat | Fark edilir, göze çarpan | There is a noticeable improvement in your English speaking skills. |
 | **Reluctant** | Sıfat | İsteksiz, çekingen | He was reluctant to share his opinion during the discussion. |
 | **Assume** | Fiil | Varsaymak, farz etmek | I didn't hear from you, so I assumed everything went well. |
+| **Bother** | Fiil | Zahmet etmek, rahatsız etmek | Don't bother cooking tonight; we can order something instead. |
+| **Reassure** | Fiil | Güvence vermek, içini rahatlatmak | The teacher tried to reassure the students before the final exam. |
