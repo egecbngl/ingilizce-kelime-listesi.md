@@ -21,3 +21,6 @@
 | **Compatible** | Sıfat | Uyumlu | Make sure the new library is compatible with your current version. |
 | **Generate** | Fiil | Oluşturmak, üretmek | The script will automatically generate a summary report. |
 | **Deploy** | Fiil | Yayına almak, dağıtmak | We plan to deploy the updated website later this evening. |
+| **Integrate** | Fiil | Bütünleştirmek, entegre etmek | We need to integrate the payment system into the main application. |
+| **Redundant** | Sıfat | Gereksiz, fazladan | Removing redundant code makes the program easier to read. |
+| **Scalable** | Sıfat | Ölçeklenebilir | They designed a scalable database that can handle millions of users. |
