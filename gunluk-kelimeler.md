@@ -22,3 +22,5 @@
 | **Assume** | Fiil | Varsaymak, farz etmek | I didn't hear from you, so I assumed everything went well. |
 | **Bother** | Fiil | Zahmet etmek, rahatsız etmek | Don't bother cooking tonight; we can order something instead. |
 | **Reassure** | Fiil | Güvence vermek, içini rahatlatmak | The teacher tried to reassure the students before the final exam. |
+| **Hesitate** | Fiil | Tereddüt etmek | Don't hesitate to ask if anything is unclear. |
+| **Acknowledge** | Fiil | Kabul etmek, farkında olmak | He refused to acknowledge that he had made a mistake. |
