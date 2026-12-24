@@ -24,3 +24,6 @@
 | **Integrate** | Fiil | Bütünleştirmek, entegre etmek | We need to integrate the payment system into the main application. |
 | **Redundant** | Sıfat | Gereksiz, fazladan | Removing redundant code makes the program easier to read. |
 | **Scalable** | Sıfat | Ölçeklenebilir | They designed a scalable database that can handle millions of users. |
+| **Implement** | Fiil | Uygulamak, hayata geçirmek | We will implement the new search feature in the next sprint. |
+| **Algorithm** | İsim | Algoritma | Choosing the right algorithm can significantly speed up the program. |
+| **Syntax** | İsim | Söz dizimi | A single missing semicolon can cause a syntax error. |
