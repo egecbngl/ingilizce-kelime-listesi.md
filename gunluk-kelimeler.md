@@ -24,3 +24,5 @@
 | **Reassure** | Fiil | Güvence vermek, içini rahatlatmak | The teacher tried to reassure the students before the final exam. |
 | **Hesitate** | Fiil | Tereddüt etmek | Don't hesitate to ask if anything is unclear. |
 | **Acknowledge** | Fiil | Kabul etmek, farkında olmak | He refused to acknowledge that he had made a mistake. |
+| **Convenient** | Sıfat | Uygun, elverişli, pratik | Online banking is very convenient when you're in a hurry. |
+| **Persuade** | Fiil | İkna etmek | She managed to persuade her friends to join the trip. |
