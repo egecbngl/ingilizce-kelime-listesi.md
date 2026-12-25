@@ -27,3 +27,6 @@
 | **Implement** | Fiil | Uygulamak, hayata geçirmek | We will implement the new search feature in the next sprint. |
 | **Algorithm** | İsim | Algoritma | Choosing the right algorithm can significantly speed up the program. |
 | **Syntax** | İsim | Söz dizimi | A single missing semicolon can cause a syntax error. |
+| **Debug** | Fiil | Hata ayıklamak | I spent an hour trying to debug the loop in my script. |
+| **Framework** | İsim | Çerçeve, yazılım çatısı | Using a modern framework helps you build web apps faster. |
+| **Variable** | İsim | Değişken | You should give every variable a clear and descriptive name. |
