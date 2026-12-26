@@ -26,3 +26,5 @@
 | **Acknowledge** | Fiil | Kabul etmek, farkında olmak | He refused to acknowledge that he had made a mistake. |
 | **Convenient** | Sıfat | Uygun, elverişli, pratik | Online banking is very convenient when you're in a hurry. |
 | **Persuade** | Fiil | İkna etmek | She managed to persuade her friends to join the trip. |
+| **Anticipate** | Fiil | Beklemek, öngörmek | We didn't anticipate such heavy traffic on a Saturday morning. |
+| **Straightforward** | Sıfat | Açık, anlaşılır, basit | The instructions on the box were pretty straightforward. |
