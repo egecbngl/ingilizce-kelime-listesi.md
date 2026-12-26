@@ -30,3 +30,6 @@
 | **Debug** | Fiil | Hata ayıklamak | I spent an hour trying to debug the loop in my script. |
 | **Framework** | İsim | Çerçeve, yazılım çatısı | Using a modern framework helps you build web apps faster. |
 | **Variable** | İsim | Değişken | You should give every variable a clear and descriptive name. |
+| **Compile** | Fiil | Derlemek | You need to compile the source code before you can run the program. |
+| **Iteration** | İsim | Tekrar, döngü adımı | Each iteration of the loop brings the calculation closer to the result. |
+| **Function** | İsim | Fonksiyon, işlev | Splitting your code into small functions makes it much easier to maintain. |
