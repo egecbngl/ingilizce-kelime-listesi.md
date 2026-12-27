@@ -33,3 +33,6 @@
 | **Compile** | Fiil | Derlemek | You need to compile the source code before you can run the program. |
 | **Iteration** | İsim | Tekrar, döngü adımı | Each iteration of the loop brings the calculation closer to the result. |
 | **Function** | İsim | Fonksiyon, işlev | Splitting your code into small functions makes it much easier to maintain. |
+| **Repository** | İsim | Depo, kod deposu | Push your latest changes to the remote repository before leaving. |
+| **Validate** | Fiil | Doğrulamak | Always validate user input before processing it in your function. |
+| **Array** | İsim | Dizi | We stored all the student grades inside a single array. |
