@@ -28,3 +28,5 @@
 | **Persuade** | Fiil | İkna etmek | She managed to persuade her friends to join the trip. |
 | **Anticipate** | Fiil | Beklemek, öngörmek | We didn't anticipate such heavy traffic on a Saturday morning. |
 | **Straightforward** | Sıfat | Açık, anlaşılır, basit | The instructions on the box were pretty straightforward. |
+| **Overcome** | Fiil | Üstesinden gelmek, aşmak | She worked hard to overcome her fear of public speaking. |
+| **Accurate** | Sıfat | Doğru, kesin, isabetli | Make sure the measurements are accurate before you start cutting. |
