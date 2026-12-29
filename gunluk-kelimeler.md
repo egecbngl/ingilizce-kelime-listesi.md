@@ -30,3 +30,5 @@
 | **Straightforward** | Sıfat | Açık, anlaşılır, basit | The instructions on the box were pretty straightforward. |
 | **Overcome** | Fiil | Üstesinden gelmek, aşmak | She worked hard to overcome her fear of public speaking. |
 | **Accurate** | Sıfat | Doğru, kesin, isabetli | Make sure the measurements are accurate before you start cutting. |
+| **Reluctant** | Sıfat | İsteksiz, gönülsüz | He was reluctant to share his personal notes before the exam. |
+| **Maintain** | Fiil | Sürdürmek, bakımını yapmak | It takes steady effort to maintain a good study habit. |
