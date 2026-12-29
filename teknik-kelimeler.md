@@ -36,3 +36,6 @@
 | **Repository** | İsim | Depo, kod deposu | Push your latest changes to the remote repository before leaving. |
 | **Validate** | Fiil | Doğrulamak | Always validate user input before processing it in your function. |
 | **Array** | İsim | Dizi | We stored all the student grades inside a single array. |
+| **Parameter** | İsim | Parametre | This function requires two numeric parameters to calculate the total. |
+| **Refactor** | Fiil | Kodu yeniden düzenlemek | We should refactor this script to make it cleaner and easier to read. |
+| **Query** | İsim | Sorgu | The database query returned fifty matching records in a second. |
