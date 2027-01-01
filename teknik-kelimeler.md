@@ -39,3 +39,6 @@
 | **Parameter** | İsim | Parametre | This function requires two numeric parameters to calculate the total. |
 | **Refactor** | Fiil | Kodu yeniden düzenlemek | We should refactor this script to make it cleaner and easier to read. |
 | **Query** | İsim | Sorgu | The database query returned fifty matching records in a second. |
+| **Boolean** | İsim / Sıfat | Mantıksal değer (doğru/yanlış) | A boolean variable can only hold two values: true or false. |
+| **Exception** | İsim | İstisna, çalışma zamanı hatası | We added a check to handle the exception without crashing the app. |
+| **Recurse** | Fiil | Özyineleme yapmak, kendini çağırmak | The function continues to recurse until it reaches the base case. |
