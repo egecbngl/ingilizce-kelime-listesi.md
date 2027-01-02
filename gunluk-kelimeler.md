@@ -34,3 +34,5 @@
 | **Maintain** | Fiil | Sürdürmek, bakımını yapmak | It takes steady effort to maintain a good study habit. |
 | **Crucial** | Sıfat | Çok önemli, kritik | Getting enough sleep before an exam is crucial for your focus. |
 | **Tendency** | İsim | Eğilim, meyil | He has a tendency to leave his assignments until the last minute. |
+| **Flexible** | Sıfat | Esnek | My schedule is quite flexible this weekend, so any time works for me. |
+| **Efficient** | Sıfat | Verimli, etkili | Writing a short script is much more efficient than doing it manually. |
