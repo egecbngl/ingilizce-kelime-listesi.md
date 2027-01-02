@@ -42,3 +42,6 @@
 | **Boolean** | İsim / Sıfat | Mantıksal değer (doğru/yanlış) | A boolean variable can only hold two values: true or false. |
 | **Exception** | İsim | İstisna, çalışma zamanı hatası | We added a check to handle the exception without crashing the app. |
 | **Recurse** | Fiil | Özyineleme yapmak, kendini çağırmak | The function continues to recurse until it reaches the base case. |
+| **Loop** | İsim / Fiil | Döngü, tekrar etmek | A `for` loop is useful when you know how many times to repeat a block of code. |
+| **Conditional** | Sıfat / İsim | Koşullu ifade | Use a conditional statement to run different code based on user input. |
+| **Merge** | Fiil | Birleştirmek | Once your feature is tested, you can merge the branch into `main`. |
